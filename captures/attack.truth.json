@@ -1,0 +1,26 @@
+{
+  "mode": "attack",
+  "stages": {
+    "port_scan": {
+      "ports_probed": 120,
+      "open_ports": [
+        18080
+      ]
+    },
+    "brute_force": {
+      "failures": 13,
+      "success": true,
+      "user": "jsmith"
+    },
+    "beacon": {
+      "requests": 22,
+      "interval_s": 3.0,
+      "jitter": 0.1
+    },
+    "dns_exfil": {
+      "domain": "sync.cdn-updates.example",
+      "queries": 36,
+      "bytes": 1072
+    }
+  }
+}
